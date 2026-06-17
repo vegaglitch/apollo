@@ -1,0 +1,12 @@
+.DS_Store
+
+# Xcode local state
+DerivedData/
+.derivedData/
+*.xcuserstate
+xcuserdata/
+
+# Swift Package Manager / Xcode package caches
+.build/
+.spm/
+.swiftpm/
